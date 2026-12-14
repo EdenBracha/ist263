@@ -36,6 +36,11 @@ footer {display: flex; padding: 20px; border-top: 2px solid #111111;}
 #footer1 a, #footer2 a, #footer3 a, #footer4 a {display: block; color: #444444; font-size: 0.9em;}
 footer h3 {font-size: 1em;}
 
+#pagetitle {text-align: center; letter-spacing: 0.1em;}
+#episodegrid {display: flex; flex-wrap: wrap; justify-content: center; width: 90%; margin: 0 auto 40px;}
+.card {flex-basis: 28%; margin: 15px; background-color: #111111; color: #F2E6D0; border-radius: 8px; text-align: center;}
+.card img {width: 100%; border-radius: 8px 8px 0 0;}
+.card h2 {font-size: 1em; font-weight: normal; margin: 12px;}
 @media (max-width: 800px) {
   nav {flex-direction: column; align-items: center; gap: 8px;}
     #socials {display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;}
@@ -45,5 +50,7 @@ footer h3 {font-size: 1em;}
   #nextdrop {width: 90%;}
   footer {flex-wrap: wrap;}
   #footerlogo, #footer1, #footer2, #footer3, #footer4 {flex-basis: 100%;}
+  .card {flex-basis: 100%;}
+  #navlinks a {display: inline-block; margin: 5px 8px;}
 }
 
