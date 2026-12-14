@@ -1,0 +1,49 @@
+body {
+  font-family: Arial, Helvetica, Sans-serif;
+  margin: 0;
+  color: #111111;
+  background-color: #F2E6D0;
+}
+a {color: #111111; text-decoration: none;}
+.skip-link {position: absolute; left: -999px;}
+.skip-link:focus {left: 10px; top: 10px; background: #FFFFFF; padding: 8px;}
+nav { 
+display: flex;
+  justify-content: space-between;
+  padding: 15px 20px;
+  align-items: center;
+  border-bottom: 2px solid #111111;
+}
+#logo {font-weight: bold; font-size: 1.2em;}
+#navlinks a {margin: 0 10px;}
+#nextdropbutton {background-color: #111111; color: #F2E6D0; padding: 8px 14px; border-radius: 5px;}
+
+main{text-align: center;}
+#hostsphoto {width: 50%; max-width: 100%; height: auto;}
+
+header {text-align: center; padding: 30px 20px;}
+#socials a {border: 1px solid #1E2633; border-radius: 20px; padding: 6px 12px; margin:0 5px;}
+header h1 {font-size: 5em; letter-spacing: 0.1em; margin: 20px 0;}
+header p{text-transform: uppercase; letter-spacing: 0.2em;}
+#watchbutton {background-color: #111111; color: #F2E6D0; padding: 10px 20px; border-radius: 5px;}
+
+#nextdrop {background-color: #111111; color: #F2E6D0; border: 1px solid #1E2633; width: 80%; margin: 30px auto; padding: 10px;}
+#nextdrop h2 {font-size: 1.2em; font-weight: normal;}
+
+footer {display: flex; padding: 20px; border-top: 2px solid #111111;}
+#footerlogo {flex: 1; font-weight: bold;}
+#footer1, #footer2, #footer3, #footer4 {flex:1;}
+#footer1 a, #footer2 a, #footer3 a, #footer4 a {display: block; color: #444444; font-size: 0.9em;}
+footer h3 {font-size: 1em;}
+
+@media (max-width: 800px) {
+  nav {flex-direction: column; align-items: center; gap: 8px;}
+    #socials {display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;}
+  header p {letter-spacing: 0.1em;}
+  header h1 {font-size: 3em;}
+  #hostsphoto {width: 90%;}
+  #nextdrop {width: 90%;}
+  footer {flex-wrap: wrap;}
+  #footerlogo, #footer1, #footer2, #footer3, #footer4 {flex-basis: 100%;}
+}
+
